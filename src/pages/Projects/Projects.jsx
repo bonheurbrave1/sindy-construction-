@@ -75,6 +75,7 @@ const Projects = () => {
     { key: "commercial", label: "Commercial" },
     { key: "industrial", label: "Industrial" },
     { key: "renovation", label: "Renovation" },
+    
   ];
 
   const projects = [
@@ -251,7 +252,7 @@ const Projects = () => {
 
   return (
     <>
-      <Helmet>
+            <Helmet>
         <title>Construction Projects Portfolio - Sindy Construction Rwanda | Residential & Commercial</title>
         <meta 
           name="description" 
@@ -373,7 +374,7 @@ const Projects = () => {
                   <div className="relative h-64 overflow-hidden">
                     <img
                       src={project.images[0]}
-                      alt={`${project.title} - Sindy Construction Project in ${project.location}`}
+                      alt={project.title}
                       className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
                       onError={(e) => {
                         e.target.style.background =
@@ -451,6 +452,7 @@ const Projects = () => {
             </AnimatePresence>
           </motion.div> 
         </div>
+
       </section>
 
       {/* Project Modal */}
@@ -489,7 +491,7 @@ const Projects = () => {
                   {/* Main Image */}
                   <img
                     src={selectedProject.images[currentImageIndex]}
-                    alt={`${selectedProject.title} construction project by Sindy Construction - Image ${
+                    alt={`${selectedProject.title} - Image ${
                       currentImageIndex + 1
                     }`}
                     className="w-full h-full object-cover"
@@ -544,7 +546,7 @@ const Projects = () => {
                       >
                         <img
                           src={image}
-                          alt={`${selectedProject.title} thumbnail ${index + 1}`}
+                          alt={`Thumbnail ${index + 1}`}
                           className="w-full h-full object-cover"
                           onError={(e) => {
                             e.target.style.background =
@@ -588,6 +590,7 @@ const Projects = () => {
                         </span>
                       </div>
                       <div className="flex justify-between">
+
                         <span className="font-semibold text-orange-500">
                         </span>
                       </div>
