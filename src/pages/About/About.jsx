@@ -15,9 +15,9 @@ const About = () => {
   });
 
   const stats = [
-    { number: '20+', label: 'Projects Completed', icon: FaAward },
-    { number: `${new Date().getFullYear() - 2018}+`, label: 'Years of Experience', icon: HiCheckCircle },
-    { number: '27+', label: 'Happy Customers', icon: HiHeart },
+    { number: '100+', label: 'Projects Completed', icon: FaAward },
+    { number: `${new Date().getFullYear() - 2015}+`, label: 'Years of Experience', icon: HiCheckCircle },
+    { number: '30+', label: 'Happy Customers', icon: HiHeart },
     { number: '12+', label: 'Team Members', icon: HiUsers },
   ];
 

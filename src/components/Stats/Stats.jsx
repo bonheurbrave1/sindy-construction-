@@ -10,13 +10,13 @@ const Stats = () => {
   });
 
   const stats = [
-    { number: "20+", label: "Projects Completed" },
+    { number: "100+", label: "Projects Completed" },
     {
-      number: new Date().getFullYear() - 2018 + "+",
+      number: new Date().getFullYear() - 2015 + "+",
       label: "Years of Experience",
     },
 
-    { number: "27+", label: "Happy Customers" },
+    { number: "30+", label: "Happy Customers" },
     { number: "12+", label: "Team Members" },
   ];
 

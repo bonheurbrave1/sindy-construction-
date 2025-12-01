@@ -75,9 +75,9 @@ const Hero = () => {
             transition={{ duration: 0.8, delay: 0.4 }}
           >
             {[
-              { number: '20+', label: 'Projects Completed' },
-              { number: new Date().getFullYear() - 2018 +"+", label: 'Years of Experience' },
-              { number: '27+', label: 'Happy Customers' }
+              { number: '100+', label: 'Projects Completed' },
+              { number: new Date().getFullYear() - 2015 +"+", label: 'Years of Experience' },
+              { number: '30+', label: 'Happy Customers'}
               
             ].map((stat, index) => (
               <motion.div

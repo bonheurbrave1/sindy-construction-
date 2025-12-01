@@ -3,7 +3,7 @@ import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { HiPhone, HiMail, HiMenu, HiX } from 'react-icons/hi';
 import { Link } from 'react-router-dom';
-import { FaFacebookF, FaXTwitter, FaInstagram, FaLinkedinIn } from "react-icons/fa6";
+import { FaFacebookF, FaXTwitter, FaInstagram, FaLinkedinIn, FaTiktok } from "react-icons/fa6";
 import logo from "../../assets/logo.png"
 const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -18,7 +18,6 @@ const Header = () => {
   }, []);
 
   const navItems = ["Home","About",'Services','Projects', 'Contact'];
-
   return (
     <>
       {/* Top Contact Bar */}
@@ -58,16 +57,16 @@ const Header = () => {
       </a>
 
       <a
-        href="https://twitter.com"
+        href="https://www.tiktok.com/@gsindyconstruction"
         target="_blank"
         rel="noopener noreferrer"
         className="bg-accent-500 hover:bg-accent-600 text-white p-2 rounded-full transition-colors"
       >
-        <FaXTwitter className="w-4 h-4" />
+        <FaTiktok className="w-4 h-4" />
       </a>
 
       <a
-        href="https://instagram.com"
+        href="https://www.instagram.com/gsindygroupcompanylimited/"
         target="_blank"
         rel="noopener noreferrer"
         className="bg-accent-500 hover:bg-accent-600 text-white p-2 rounded-full transition-colors"
